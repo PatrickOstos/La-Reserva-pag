@@ -48,4 +48,4 @@ git push -u origin main
 2. Ve a **Settings > Pages**.
 3. En **Build and deployment**, elige **Deploy from a branch**.
 4. Selecciona la rama `main` y la carpeta `/root`.
-5. Guarda.
+5. Guarda. 
